@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://6egpktugegru"]
+
+[ext_resource type="FontFile" uid="uid://dloh6yb26to1h" path="res://asset/fonts/Kenney Future Narrow.ttf" id="1_m3oqj"]
+[ext_resource type="Texture2D" uid="uid://dpm7gsab3tbe4" path="res://asset/images/popmenu.png" id="1_p4sbk"]
+[ext_resource type="Texture2D" uid="uid://bm4ing18pu6fp" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_Blank_Arrow.png" id="3_yv0f1"]
+[ext_resource type="Texture2D" uid="uid://dfv6tfw8vj5ee" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_Arrow.png" id="4_jg35h"]
+[ext_resource type="Texture2D" uid="uid://nbcql5w1rm85" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_Blank_Menu.png" id="5_50wcb"]
+[ext_resource type="Texture2D" uid="uid://drexyqfhte3ma" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_Menu.png" id="6_14dm2"]
+
+[node name="ClearUI" type="CanvasLayer" unique_id=1772700030]
+process_mode = 3
+
+[node name="Control" type="Control" parent="." unique_id=104287343]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=227980337]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02745098, 0.02745098, 0.02745098, 0.23529412)
+
+[node name="Label" type="Label" parent="Control/ColorRect" unique_id=377110124]
+z_index = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.41835937
+anchor_top = 0.3826389
+anchor_right = 0.56210935
+anchor_bottom = 0.46180555
+offset_left = -43.5
+offset_top = -11.5
+offset_right = 43.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_m3oqj")
+theme_override_font_sizes/font_size = 70
+text = "Clear!"
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="Control" unique_id=1771098256]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -290.0
+offset_top = -348.0
+offset_right = 250.0
+offset_bottom = 352.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_p4sbk")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="NextButton" type="TextureButton" parent="Control" unique_id=460473479]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.49921876
+anchor_top = 0.65833336
+anchor_right = 0.49921876
+anchor_bottom = 0.65833336
+offset_left = -84.0
+offset_top = -77.0
+offset_right = 84.0
+offset_bottom = 77.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.8, 0.8)
+texture_normal = ExtResource("3_yv0f1")
+texture_hover = ExtResource("4_jg35h")
+metadata/_edit_use_anchors_ = true
+
+[node name="MenuButton" type="TextureButton" parent="Control" unique_id=60152101]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.484375
+anchor_top = 0.28377777
+anchor_right = 0.484375
+anchor_bottom = 0.28377777
+offset_left = -35.0
+offset_top = -34.319992
+offset_right = 93.0
+offset_bottom = 91.68001
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("5_50wcb")
+texture_hover = ExtResource("6_14dm2")
+metadata/_edit_use_anchors_ = true

@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://d0ldpojbhvl15"]
+
+[ext_resource type="Texture2D" uid="uid://csag1qmxtmlwm" path="res://asset/images/object/unpressed_button.png" id="1_n4tde"]
+[ext_resource type="Script" uid="uid://co4eum8q0jgg0" path="res://button.gd" id="1_vxja4"]
+[ext_resource type="Texture2D" uid="uid://kjltgqwt4s2r" path="res://asset/images/object/pressed_button.png" id="2_vxja4"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lt4la"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_n4tde")
+}],
+"loop": true,
+"name": &"off",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_vxja4")
+}],
+"loop": true,
+"name": &"on",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4amfo"]
+size = Vector2(18, 3)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2kp8h"]
+size = Vector2(16, 7)
+
+[node name="Button" type="StaticBody2D" unique_id=1158359103]
+scale = Vector2(2, 2)
+script = ExtResource("1_vxja4")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=324199157]
+sprite_frames = SubResource("SpriteFrames_lt4la")
+animation = &"off"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=338175224]
+position = Vector2(0, 10)
+shape = SubResource("RectangleShape2D_4amfo")
+
+[node name="DetectArea" type="Area2D" parent="." unique_id=168609623]
+collision_mask = 14
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectArea" unique_id=1066491723]
+position = Vector2(0, 6.5)
+shape = SubResource("RectangleShape2D_2kp8h")

@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://sabrv80brbri"]
+
+[ext_resource type="Script" uid="uid://3psiqg6yaxno" path="res://ingame_ui.gd" id="1_vs8bb"]
+[ext_resource type="Texture2D" uid="uid://c36kpxe37ffbx" path="res://asset/images/Basic_GUI_Bundle/BoxesBanners/Box_WhiteOutline_Square.png" id="2_ffqsk"]
+[ext_resource type="Texture2D" uid="uid://nbcql5w1rm85" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_Blank_Menu.png" id="2_pmrb8"]
+[ext_resource type="Texture2D" uid="uid://drexyqfhte3ma" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_Menu.png" id="3_7hwiw"]
+[ext_resource type="Texture2D" uid="uid://u0bmiqapamro" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_Blank_Return.png" id="4_lclmj"]
+[ext_resource type="Texture2D" uid="uid://bab2xlw74gvu0" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_Return.png" id="5_yboc6"]
+[ext_resource type="Texture2D" uid="uid://ccef13khiqlp8" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_Blank_Home.png" id="6_1f6hn"]
+[ext_resource type="Texture2D" uid="uid://clp7sxr2r358f" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_Home.png" id="7_1krrs"]
+
+[node name="InGameUI" type="CanvasLayer" unique_id=1517589351]
+script = ExtResource("1_vs8bb")
+
+[node name="Control" type="Control" parent="." unique_id=1593268253]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -603.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SettingsButton" type="TextureButton" parent="Control" unique_id=1274743842]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.90753126
+anchor_top = 0.39720505
+anchor_right = 0.92281246
+anchor_bottom = 0.55906844
+offset_left = -31.640015
+offset_top = -31.472992
+offset_right = 76.79999
+offset_bottom = 75.58899
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("2_pmrb8")
+texture_hover = ExtResource("3_7hwiw")
+metadata/_edit_use_anchors_ = true
+
+[node name="RestartButton" type="TextureButton" parent="Control" unique_id=555179280]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 72.00001
+offset_top = -51.5
+offset_right = 209.0
+offset_bottom = 95.5
+grow_vertical = 2
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("4_lclmj")
+texture_hover = ExtResource("5_yboc6")
+
+[node name="MenuButton" type="TextureButton" parent="Control" unique_id=1489876496]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.8305939
+anchor_top = 0.3759231
+anchor_right = 0.8305939
+anchor_bottom = 0.3759231
+offset_left = -38.160004
+offset_top = -38.983
+offset_right = 113.84
+offset_bottom = 117.017
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("6_1f6hn")
+texture_hover = ExtResource("7_1krrs")
+metadata/_edit_use_anchors_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Control" unique_id=807578868]
+z_index = -1
+position = Vector2(637, 37.12496)
+scale = Vector2(0.8919271, 0.05195445)
+texture = ExtResource("2_ffqsk")

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bqco8naddyrij"]
+
+[ext_resource type="Script" uid="uid://dp75b28j6p3om" path="res://box_1.gd" id="1_78r5u"]
+[ext_resource type="Texture2D" uid="uid://ug2shhein2dh" path="res://asset/images/object/box.png" id="1_w7rbg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_78r5u"]
+size = Vector2(26, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lcwqr"]
+size = Vector2(26.153849, 26.153849)
+
+[node name="Box1" type="StaticBody2D" unique_id=261106827]
+scale = Vector2(1.3, 1.3)
+collision_layer = 8
+collision_mask = 5
+script = ExtResource("1_78r5u")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1391385494]
+texture = ExtResource("1_w7rbg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=781836380]
+shape = SubResource("RectangleShape2D_78r5u")
+
+[node name="BodyArea" type="Area2D" parent="." unique_id=1965394954]
+collision_layer = 9
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BodyArea" unique_id=1365960263]
+shape = SubResource("RectangleShape2D_lcwqr")

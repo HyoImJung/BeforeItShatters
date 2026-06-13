@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://dct66egglt4v2"]
+
+[ext_resource type="Script" uid="uid://wr4u342idcos" path="res://stage_menu.gd" id="1_fcg0l"]
+[ext_resource type="Texture2D" uid="uid://c6h2vbsp02i4g" path="res://asset/images/stagemenu.png" id="2_2ejxf"]
+[ext_resource type="PackedScene" uid="uid://8nvncvxyt43x" path="res://setting.tscn" id="3_oorb8"]
+[ext_resource type="Texture2D" uid="uid://chwqqknd5cpjk" path="res://asset/images/Basic_GUI_Bundle/ButtonsIcons/IconButton_Small_Green_Circle.png" id="3_q8l4g"]
+[ext_resource type="Texture2D" uid="uid://dcbt1jrkgt8oa" path="res://asset/images/Basic_GUI_Bundle/ButtonsIcons/IconButton_Small_Blue_Circle.png" id="4_cwkr5"]
+[ext_resource type="Texture2D" uid="uid://dgcjpkif7gqdp" path="res://asset/images/Basic_GUI_Bundle/ButtonsIcons/IconButton_Small_GreyOutline_Circle.png" id="5_vuiqy"]
+[ext_resource type="Texture2D" uid="uid://brko4swm1nkbm" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_Check.png" id="6_cwkr5"]
+[ext_resource type="Texture2D" uid="uid://ccef13khiqlp8" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_Blank_Home.png" id="7_b0g6v"]
+[ext_resource type="Texture2D" uid="uid://clp7sxr2r358f" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_Home.png" id="8_ini1s"]
+[ext_resource type="Texture2D" uid="uid://nbcql5w1rm85" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_Blank_Menu.png" id="9_6kkga"]
+[ext_resource type="Texture2D" uid="uid://drexyqfhte3ma" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_Menu.png" id="10_x1ksw"]
+
+[node name="stageMenu" type="Control" unique_id=623364192]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fcg0l")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1639669804]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+texture = ExtResource("2_2ejxf")
+expand_mode = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1138472971]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 267.0
+offset_top = -54.0
+offset_right = 854.49976
+offset_bottom = 213.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.4, 0.4)
+
+[node name="Stage1Button" type="TextureButton" parent="HBoxContainer" unique_id=689115367]
+layout_mode = 2
+size_flags_horizontal = 2
+texture_normal = ExtResource("3_q8l4g")
+texture_hover = ExtResource("4_cwkr5")
+texture_disabled = ExtResource("5_vuiqy")
+
+[node name="clearMark1" type="TextureRect" parent="HBoxContainer/Stage1Button" unique_id=870526209]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_cwkr5")
+
+[node name="Stage2Button" type="TextureButton" parent="HBoxContainer" unique_id=12485906]
+layout_mode = 2
+size_flags_horizontal = 2
+texture_normal = ExtResource("3_q8l4g")
+texture_hover = ExtResource("4_cwkr5")
+texture_disabled = ExtResource("5_vuiqy")
+
+[node name="clearMark2" type="TextureRect" parent="HBoxContainer/Stage2Button" unique_id=1818585564]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_cwkr5")
+
+[node name="Stage3Button" type="TextureButton" parent="HBoxContainer" unique_id=398412308]
+layout_mode = 2
+texture_normal = ExtResource("3_q8l4g")
+texture_hover = ExtResource("4_cwkr5")
+texture_disabled = ExtResource("5_vuiqy")
+
+[node name="clearMark3" type="TextureRect" parent="HBoxContainer/Stage3Button" unique_id=1204949525]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_cwkr5")
+
+[node name="TitleButton" type="TextureButton" parent="." unique_id=1929047248]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.92234385
+anchor_top = 0.10261112
+anchor_right = 0.92234385
+anchor_bottom = 0.10261112
+offset_left = -37.600037
+offset_top = -38.88
+offset_right = 114.39996
+offset_bottom = 117.119995
+grow_horizontal = 2
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("7_b0g6v")
+texture_hover = ExtResource("8_ini1s")
+metadata/_edit_use_anchors_ = true
+
+[node name="SettingsButton" type="TextureButton" parent="." unique_id=1931085463]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.8460938
+anchor_top = 0.10927778
+anchor_right = 0.8460938
+anchor_bottom = 0.10927778
+offset_left = -32.0
+offset_top = -31.680002
+offset_right = 96.0
+offset_bottom = 94.32
+grow_horizontal = 2
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("9_6kkga")
+texture_hover = ExtResource("10_x1ksw")
+metadata/_edit_use_anchors_ = true
+
+[node name="Settings" parent="." unique_id=1666237469 instance=ExtResource("3_oorb8")]
+
+[connection signal="pressed" from="HBoxContainer/Stage1Button" to="." method="_on_stage_1_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/Stage2Button" to="." method="_on_stage_2_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/Stage3Button" to="." method="_on_stage_3_button_pressed"]
+[connection signal="pressed" from="TitleButton" to="." method="_on_title_button_pressed"]
+[connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]

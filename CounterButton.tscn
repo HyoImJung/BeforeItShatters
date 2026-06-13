@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://s2t0f3h31gou"]
+
+[ext_resource type="Script" uid="uid://co4eum8q0jgg0" path="res://button.gd" id="1_j53v8"]
+[ext_resource type="Texture2D" uid="uid://cbc8qitvxtxpy" path="res://asset/images/object/unpressed_button2.png" id="2_j53v8"]
+[ext_resource type="Texture2D" uid="uid://kjltgqwt4s2r" path="res://asset/images/object/pressed_button.png" id="3_fu71o"]
+[ext_resource type="AudioStream" uid="uid://bv6djw8esvlhy" path="res://asset/sound/button.mp3" id="4_nlpbc"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lt4la"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_j53v8")
+}],
+"loop": true,
+"name": &"off",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_fu71o")
+}],
+"loop": true,
+"name": &"on",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4amfo"]
+size = Vector2(18, 4.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2kp8h"]
+size = Vector2(16, 8.5)
+
+[node name="Button" type="StaticBody2D" unique_id=1158359103 groups=["counter_button"]]
+scale = Vector2(2, 2)
+script = ExtResource("1_j53v8")
+button_type = 0
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=324199157]
+sprite_frames = SubResource("SpriteFrames_lt4la")
+animation = &"off"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=338175224]
+position = Vector2(0, 9.25)
+shape = SubResource("RectangleShape2D_4amfo")
+
+[node name="DetectArea" type="Area2D" parent="." unique_id=168609623]
+collision_mask = 14
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectArea" unique_id=1066491723]
+position = Vector2(0, 5.75)
+shape = SubResource("RectangleShape2D_2kp8h")
+
+[node name="ButtonSound" type="AudioStreamPlayer2D" parent="." unique_id=58461503]
+stream = ExtResource("4_nlpbc")

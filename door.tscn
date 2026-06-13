@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://cl3tmguse0yko"]
+
+[ext_resource type="Script" uid="uid://dpfl23hsuaosx" path="res://door.gd" id="1_0phs7"]
+[ext_resource type="Texture2D" uid="uid://dxqpp1hhlaeo1" path="res://asset/images/object/ClosedDoor.png" id="2_50cdl"]
+[ext_resource type="Texture2D" uid="uid://cjey1c8svq7dk" path="res://asset/images/object/OpenedDoor.png" id="3_y5njw"]
+[ext_resource type="AudioStream" uid="uid://hmrj5cb2d8ww" path="res://asset/sound/open_door.wav" id="4_y5njw"]
+[ext_resource type="AudioStream" uid="uid://7ese1so3miuq" path="res://asset/sound/locked_door.wav" id="5_4xadh"]
+[ext_resource type="FontFile" uid="uid://7ngoq86q0siw" path="res://asset/fonts/Probly12-CJK.ttf" id="6_4xadh"]
+[ext_resource type="Texture2D" uid="uid://cr220eltbgnxp" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_Logk.png" id="7_6hwww"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4xadh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_50cdl")
+}],
+"loop": true,
+"name": &"closed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_y5njw")
+}],
+"loop": true,
+"name": &"open",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6hwww"]
+size = Vector2(24, 36)
+
+[node name="Door" type="Area2D" unique_id=2052874177]
+z_index = -1
+scale = Vector2(2.4, 2.4)
+collision_mask = 6
+script = ExtResource("1_0phs7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=255024667]
+position = Vector2(0, -3)
+sprite_frames = SubResource("SpriteFrames_4xadh")
+animation = &"closed"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2082499438]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_6hwww")
+
+[node name="OpenSound" type="AudioStreamPlayer2D" parent="." unique_id=1311441614]
+stream = ExtResource("4_y5njw")
+
+[node name="LockedSound" type="AudioStreamPlayer2D" parent="." unique_id=448975964]
+stream = ExtResource("5_4xadh")
+
+[node name="LockedLabel" type="Label" parent="." unique_id=674115499]
+offset_left = -34.166664
+offset_top = -34.166668
+offset_right = 35.833336
+offset_bottom = -23.166668
+theme_override_constants/outline_size = 1
+theme_override_fonts/font = ExtResource("6_4xadh")
+theme_override_font_sizes/font_size = 15
+text = "문이 잠겨있다"
+
+[node name="LockedIcon" type="TextureRect" parent="." unique_id=1679933595]
+offset_left = -7.916668
+offset_top = -20.0
+offset_right = 8.083332
+offset_bottom = -2.0
+texture = ExtResource("7_6hwww")
+expand_mode = 1

@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://8nvncvxyt43x"]
+
+[ext_resource type="Script" uid="uid://bu6ifdo2legr0" path="res://setting.gd" id="1_a42w7"]
+[ext_resource type="Texture2D" uid="uid://dpm7gsab3tbe4" path="res://asset/images/popmenu.png" id="2_110nh"]
+[ext_resource type="Texture2D" uid="uid://ct0gd6bp85w6t" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_Music.png" id="3_twti6"]
+[ext_resource type="Texture2D" uid="uid://o7pm4626emtr" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_MusicOff.png" id="4_q554q"]
+[ext_resource type="Texture2D" uid="uid://dftxile7gxk0h" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_Audio.png" id="5_8cg5j"]
+[ext_resource type="Texture2D" uid="uid://dc8nvuuc3qjmt" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_AudioOff.png" id="6_4ynqn"]
+[ext_resource type="Texture2D" uid="uid://b5oxg3af2sol4" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_Blank_X.png" id="7_sj44r"]
+[ext_resource type="Texture2D" uid="uid://brmtcxq6fgy04" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_X.png" id="8_vtcyg"]
+
+[node name="Settings" type="CanvasLayer" unique_id=1666237469]
+process_mode = 3
+script = ExtResource("1_a42w7")
+bgm_on_texture = ExtResource("3_twti6")
+bgm_off_texture = ExtResource("4_q554q")
+sfx_on_texture = ExtResource("5_8cg5j")
+sfx_off_texture = ExtResource("6_4ynqn")
+
+[node name="Control" type="Control" parent="." unique_id=2049296577]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=777583083]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.23529412)
+
+[node name="TextureRect" type="TextureRect" parent="Control" unique_id=1678399493]
+layout_mode = 0
+offset_left = 350.0
+offset_top = 12.0
+offset_right = 890.0
+offset_bottom = 712.0
+texture = ExtResource("2_110nh")
+expand_mode = 1
+
+[node name="BGMButton" type="TextureButton" parent="Control" unique_id=1230871811]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.55534375
+anchor_top = 0.60994446
+anchor_right = 0.5804688
+anchor_bottom = 0.65555555
+offset_left = -47.840027
+offset_top = -49.159973
+offset_right = 80.0
+offset_bottom = 82.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("3_twti6")
+texture_pressed = ExtResource("4_q554q")
+metadata/_edit_use_anchors_ = true
+
+[node name="SFXButton" type="TextureButton" parent="Control" unique_id=560840796]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.4219219
+anchor_top = 0.6113333
+anchor_right = 0.4219219
+anchor_bottom = 0.6113333
+offset_left = -44.06006
+offset_top = -50.160004
+offset_right = 102.93994
+offset_bottom = 117.84
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("5_8cg5j")
+texture_pressed = ExtResource("6_4ynqn")
+metadata/_edit_use_anchors_ = true
+
+[node name="CloseButton" type="TextureButton" parent="Control" unique_id=1303450568]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.49067193
+anchor_top = 0.30205557
+anchor_right = 0.49067193
+anchor_bottom = 0.30205557
+offset_left = -45.06006
+offset_top = -44.48001
+offset_right = 103.93994
+offset_bottom = 103.51999
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("7_sj44r")
+texture_hover = ExtResource("8_vtcyg")
+metadata/_edit_use_anchors_ = true

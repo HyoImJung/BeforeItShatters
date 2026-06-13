@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://c22hkea68n63r"]
+
+[ext_resource type="Texture2D" uid="uid://dpm7gsab3tbe4" path="res://asset/images/popmenu.png" id="1_ji7mg"]
+[ext_resource type="FontFile" uid="uid://dloh6yb26to1h" path="res://asset/fonts/Kenney Future Narrow.ttf" id="2_xu1am"]
+[ext_resource type="Texture2D" uid="uid://u0bmiqapamro" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_Blank_Return.png" id="3_4fpvo"]
+[ext_resource type="Texture2D" uid="uid://bab2xlw74gvu0" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_Return.png" id="4_t4yam"]
+[ext_resource type="Texture2D" uid="uid://nbcql5w1rm85" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_Blank_Menu.png" id="5_f3aqa"]
+[ext_resource type="Texture2D" uid="uid://drexyqfhte3ma" path="res://asset/images/Basic_GUI_Bundle/Icons/Icon_Small_WhiteOutline_Menu.png" id="6_rsdxf"]
+
+[node name="GameOverUI" type="CanvasLayer" unique_id=1186057964]
+process_mode = 3
+
+[node name="Control" type="Control" parent="." unique_id=1761509350]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=423347152]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.23529412)
+
+[node name="TextureRect" type="TextureRect" parent="Control" unique_id=393117292]
+z_index = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -290.0
+offset_top = -348.0
+offset_right = 250.0
+offset_bottom = 352.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ji7mg")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="Control/TextureRect" unique_id=29160071]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.25092593
+anchor_top = 0.385
+anchor_right = 0.7601852
+anchor_bottom = 0.44928572
+offset_left = -43.5
+offset_top = -11.5
+offset_right = 43.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("2_xu1am")
+theme_override_font_sizes/font_size = 60
+text = "Game Over"
+metadata/_edit_use_anchors_ = true
+
+[node name="RetryButton" type="TextureButton" parent="Control" unique_id=246851888]
+z_index = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.4855469
+anchor_top = 0.65347224
+anchor_right = 0.4855469
+anchor_bottom = 0.65347224
+offset_left = -68.5
+offset_top = -73.5
+offset_right = 68.5
+offset_bottom = 73.5
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("3_4fpvo")
+texture_hover = ExtResource("4_t4yam")
+metadata/_edit_use_anchors_ = true
+
+[node name="MenuButton" type="TextureButton" parent="Control" unique_id=462043344]
+z_index = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.48359376
+anchor_top = 0.28100002
+anchor_right = 0.48359376
+anchor_bottom = 0.28100002
+offset_left = -34.0
+offset_top = -32.320007
+offset_right = 94.0
+offset_bottom = 93.67999
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("5_f3aqa")
+texture_hover = ExtResource("6_rsdxf")
+metadata/_edit_use_anchors_ = true

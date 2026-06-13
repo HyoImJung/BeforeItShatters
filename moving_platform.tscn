@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://057jcekh1bt1"]
+
+[ext_resource type="Script" uid="uid://ckurv066mubyx" path="res://moving_platform.gd" id="1_hrpga"]
+[ext_resource type="Texture2D" uid="uid://c05j0lu3vsgc8" path="res://asset/images/Map/tile/Spritesheet.png" id="1_q06lf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hrpga"]
+size = Vector2(129, 15)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f8lbu"]
+size = Vector2(13, 14)
+
+[node name="Moving Platform" type="AnimatableBody2D" unique_id=1717477198]
+script = ExtResource("1_hrpga")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=537430543]
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D" unique_id=169741394]
+position = Vector2(0, 0.5)
+scale = Vector2(1, 1.0625)
+texture = ExtResource("1_q06lf")
+region_enabled = true
+region_rect = Rect2(48.302486, 16.63322, 14.964249, 16.259235)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=100741232]
+position = Vector2(14, 0.5)
+scale = Vector2(1, 1.0625)
+texture = ExtResource("1_q06lf")
+region_enabled = true
+region_rect = Rect2(48.302486, 16.63322, 14.964249, 16.259235)
+
+[node name="Sprite2D3" type="Sprite2D" parent="Sprite2D" unique_id=1801832815]
+position = Vector2(27, 0.5)
+scale = Vector2(1, 1.0625)
+texture = ExtResource("1_q06lf")
+region_enabled = true
+region_rect = Rect2(48.302486, 16.63322, 14.964249, 16.259235)
+
+[node name="Sprite2D4" type="Sprite2D" parent="Sprite2D" unique_id=771906747]
+position = Vector2(41, 0.5)
+scale = Vector2(1, 1.0625)
+texture = ExtResource("1_q06lf")
+region_enabled = true
+region_rect = Rect2(48.302486, 16.63322, 14.964249, 16.259235)
+
+[node name="Sprite2D5" type="Sprite2D" parent="Sprite2D" unique_id=2054171002]
+position = Vector2(53, 0.49999952)
+scale = Vector2(1, 1.0625)
+texture = ExtResource("1_q06lf")
+region_enabled = true
+region_rect = Rect2(48.302486, 16.63322, 14.964249, 16.259235)
+
+[node name="Sprite2D8" type="Sprite2D" parent="Sprite2D" unique_id=960237782]
+position = Vector2(65, 0.5000003)
+scale = Vector2(1, 1.0625001)
+texture = ExtResource("1_q06lf")
+region_enabled = true
+region_rect = Rect2(48.302486, 16.63322, 14.964249, 16.259235)
+
+[node name="Sprite2D9" type="Sprite2D" parent="Sprite2D" unique_id=480917810]
+position = Vector2(77, 0.50000095)
+scale = Vector2(1, 1.0625)
+texture = ExtResource("1_q06lf")
+region_enabled = true
+region_rect = Rect2(48.302486, 16.63322, 14.964249, 16.259235)
+
+[node name="Sprite2D10" type="Sprite2D" parent="Sprite2D" unique_id=82598786]
+position = Vector2(89, 0.5000005)
+scale = Vector2(1, 1.0625)
+texture = ExtResource("1_q06lf")
+region_enabled = true
+region_rect = Rect2(48.302486, 16.63322, 14.964249, 16.259235)
+
+[node name="Sprite2D11" type="Sprite2D" parent="Sprite2D" unique_id=1129236303]
+position = Vector2(101, 0.5000012)
+scale = Vector2(1, 1.0625001)
+texture = ExtResource("1_q06lf")
+region_enabled = true
+region_rect = Rect2(48.302486, 16.63322, 14.964249, 16.259235)
+
+[node name="Sprite2D6" type="Sprite2D" parent="Sprite2D" unique_id=1610464974]
+position = Vector2(114, 0.14062522)
+scale = Vector2(1, 1.1227678)
+texture = ExtResource("1_q06lf")
+region_enabled = true
+region_rect = Rect2(143.90231, 16.890965, 13.509918, 14.78447)
+
+[node name="Sprite2D7" type="Sprite2D" parent="Sprite2D" unique_id=1535635785]
+position = Vector2(114.49999, -12.089286)
+scale = Vector2(1.0833318, 0.61383927)
+texture = ExtResource("1_q06lf")
+region_enabled = true
+region_rect = Rect2(145.45627, 208.38208, 12.107697, 16.115356)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1158733349]
+position = Vector2(56.5, -0.5)
+shape = SubResource("RectangleShape2D_hrpga")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1462821893]
+position = Vector2(114.5, -10)
+shape = SubResource("RectangleShape2D_f8lbu")
