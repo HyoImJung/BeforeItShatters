@@ -8463,16 +8463,12 @@ position = Vector2(1880, 60)
 stage_number = 2
 
 [node name="InGameUI" parent="." unique_id=1517589351 instance=ExtResource("10_cgw6w")]
-visible = false
 
 [node name="GameOverUI" parent="." unique_id=1186057964 instance=ExtResource("11_vfqfp")]
-visible = false
 
 [node name="ClearUI" parent="." unique_id=1772700030 instance=ExtResource("12_bina8")]
-visible = false
 
 [node name="Settings" parent="." unique_id=1666237469 instance=ExtResource("13_vfqfp")]
-visible = false
 
 [node name="Box1" parent="." unique_id=261106827 instance=ExtResource("14_lwsrq")]
 position = Vector2(149.00002, 76.00001)

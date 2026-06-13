@@ -47,4 +47,4 @@ func _on_next():
 	match stage_number:
 		1: GameManager.go_to_scene("stage_1")
 		2: GameManager.go_to_scene("stage_2")
-		3: GameManager.go_to_scene("stage_menu")  # 마지막 스테이지면 메뉴로
+		3: GameManager.go_to_scene("stage_menu") 
